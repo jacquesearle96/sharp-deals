@@ -1,0 +1,78 @@
+[
+ {
+  "store": "pnp",
+  "ok": true,
+  "count": 10965,
+  "at": "2026-12-10T23:09:00.752Z",
+  "notes": [
+   "search \"milk\" failed after 3 tries: Error: page.evaluate: Error: 504 from PnP search",
+   "search \"bread\" failed after 3 tries: Error: page.evaluate: Error: 504 from PnP search",
+   "search \"eggs\" failed after 3 tries: Error: page.evaluate: Error: 504 from PnP search",
+   "search \"butter\" failed after 3 tries: Error: page.evaluate: Error: 504 from PnP search",
+   "stopped after 4 search terms failed in a row"
+  ],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "checkers",
+  "ok": true,
+  "count": 1608,
+  "at": "2026-12-12T05:41:49.847Z",
+  "notes": [
+   "found 1345; kept 263 unexpired items from the last run"
+  ]
+ },
+ {
+  "store": "woolworths",
+  "ok": true,
+  "count": 2968,
+  "at": "2026-12-12T09:53:47.278Z",
+  "notes": []
+ },
+ {
+  "store": "foodlovers",
+  "ok": true,
+  "count": 187,
+  "at": "2026-12-12T05:43:20.912Z",
+  "notes": []
+ },
+ {
+  "store": "spar",
+  "ok": true,
+  "count": 11,
+  "at": "2026-12-12T10:15:26.857Z",
+  "notes": []
+ },
+ {
+  "store": "clicks",
+  "ok": true,
+  "count": 499,
+  "at": "2026-12-12T10:07:40.993Z",
+  "notes": []
+ },
+ {
+  "store": "dischem",
+  "ok": true,
+  "count": 354,
+  "at": "2026-10-31T05:05:47.087Z",
+  "notes": [
+   "no products on https://www.dischem.co.za/on-promotion: title \"Just a moment...\" at https://www.dischem.co.za/on-promotion?p=1; text: www.dischem.co.za Performing security verification This website uses a security service to protect against malicious bot"
+  ],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "babycity",
+  "ok": true,
+  "count": 2920,
+  "at": "2026-12-12T10:15:34.481Z",
+  "notes": []
+ },
+ {
+  "store": "babiesrus",
+  "ok": true,
+  "count": 2317,
+  "at": "2026-12-10T23:44:07.027Z",
+  "notes": [],
+  "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.babiesrus.co.za/shop-by-department/breast-feeding?p=1\", waiting until \"domcontentloaded\"\n"
+ }
+]
