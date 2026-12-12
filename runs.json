@@ -1,0 +1,18 @@
+[
+ {
+  "store": "checkers",
+  "ok": true,
+  "count": 1608,
+  "at": "2026-12-12T05:41:49.847Z",
+  "notes": [
+   "found 1345; kept 263 unexpired items from the last run"
+  ]
+ },
+ {
+  "store": "foodlovers",
+  "ok": true,
+  "count": 187,
+  "at": "2026-12-12T05:43:20.912Z",
+  "notes": []
+ }
+]
