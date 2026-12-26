@@ -1,0 +1,80 @@
+[
+ {
+  "store": "pnp",
+  "ok": true,
+  "count": 10880,
+  "at": "2026-12-24T18:58:23.916Z",
+  "notes": [
+   "search \"milk\" failed after 3 tries: Error: page.evaluate: Error: 503 from PnP search",
+   "search \"bread\" failed after 3 tries: Error: page.evaluate: Error: 503 from PnP search",
+   "search \"eggs\" failed after 3 tries: Error: page.evaluate: Error: 503 from PnP search",
+   "search \"butter\" failed after 3 tries: Error: page.evaluate: Error: 503 from PnP search",
+   "stopped after 4 search terms failed in a row"
+  ],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "checkers",
+  "ok": true,
+  "count": 2180,
+  "at": "2026-12-26T17:41:46.037Z",
+  "notes": [
+   "found 1432; kept 748 unexpired items from the last run"
+  ]
+ },
+ {
+  "store": "woolworths",
+  "ok": true,
+  "count": 3036,
+  "at": "2026-12-26T22:06:04.655Z",
+  "notes": []
+ },
+ {
+  "store": "foodlovers",
+  "ok": true,
+  "count": 1,
+  "at": "2026-12-26T17:43:13.994Z",
+  "notes": []
+ },
+ {
+  "store": "spar",
+  "ok": true,
+  "count": 11,
+  "at": "2026-12-26T22:21:27.140Z",
+  "notes": []
+ },
+ {
+  "store": "clicks",
+  "ok": true,
+  "count": 80,
+  "at": "2026-12-26T22:20:24.726Z",
+  "notes": [
+   "only 80 products, down from 400 last run"
+  ]
+ },
+ {
+  "store": "dischem",
+  "ok": true,
+  "count": 354,
+  "at": "2026-10-31T05:05:47.087Z",
+  "notes": [
+   "no products on https://www.dischem.co.za/on-promotion: title \"Just a moment...\" at https://www.dischem.co.za/on-promotion?p=1; text: www.dischem.co.za Performing security verification This website uses a security service to protect against malicious bot"
+  ],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "babycity",
+  "ok": true,
+  "count": 2917,
+  "at": "2026-12-26T22:21:35.052Z",
+  "notes": []
+ },
+ {
+  "store": "babiesrus",
+  "ok": true,
+  "count": 2309,
+  "at": "2026-12-26T13:56:53.553Z",
+  "notes": [],
+  "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.babiesrus.co.za/shop-by-department/nappies-changing?p=4\", waiting until \"domcontentloaded\"\n"
+ }
+]
