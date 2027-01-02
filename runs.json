@@ -1,0 +1,81 @@
+[
+ {
+  "store": "pnp",
+  "ok": true,
+  "count": 10775,
+  "at": "2027-01-02T06:48:28.453Z",
+  "notes": []
+ },
+ {
+  "store": "checkers",
+  "ok": true,
+  "count": 1190,
+  "at": "2027-01-02T05:41:59.155Z",
+  "notes": [
+   "found 1173; kept 17 unexpired items from the last run"
+  ]
+ },
+ {
+  "store": "woolworths",
+  "ok": true,
+  "count": 3039,
+  "at": "2027-01-01T20:06:08.182Z",
+  "notes": [],
+  "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.woolworths.co.za/browse?searchterm=pizza&page=2\", waiting until \"domcontentloaded\"\n"
+ },
+ {
+  "store": "foodlovers",
+  "ok": true,
+  "count": 1,
+  "at": "2027-01-02T05:43:15.501Z",
+  "notes": []
+ },
+ {
+  "store": "spar",
+  "ok": true,
+  "count": 11,
+  "at": "2026-12-27T06:25:51.162Z",
+  "notes": [],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "clicks",
+  "ok": true,
+  "count": 782,
+  "at": "2026-12-27T13:57:25.788Z",
+  "notes": [
+   "no products on /health-and-pharmacy/c/OH10005?q=%3Arele: title \"Attention Required! | Cloudflare\" at https://clicks.co.za/health-and-pharmacy/c/OH10005?q=%3Arelevance%3ApromoStickerplp%3A2%3A; text: Sorry, you have been blocked You are unable to access clicks.co.za Why have I been blocked? This webs",
+   "no products on /toiletries/c/OH10010?q=%3Arelevance%3Ap: title \"Attention Required! | Cloudflare\" at https://clicks.co.za/toiletries/c/OH10010?q=%3Arelevance%3ApromoStickerplp%3A1%3ApromoStic; text: Sorry, you have been blocked You are unable to access clicks.co.za Why have I been blocked? This webs",
+   "no products on /beauty/c/OH10001?q=%3Arelevance%3Apromo: title \"Attention Required! | Cloudflare\" at https://clicks.co.za/beauty/c/OH10001?q=%3Arelevance%3ApromoStickerplp%3A2%3ApromoStickerp; text: Sorry, you have been blocked You are unable to access clicks.co.za Why have I been blocked? This webs",
+   "no products on /products/c/OH1?q=%3Arelevance%3Acategor: title \"Attention Required! | Cloudflare\" at https://clicks.co.za/products/c/OH1?q=%3Arelevance%3Acategory%3AOH10008%3ApromoStickerplp%; text: Sorry, you have been blocked You are unable to access clicks.co.za Why have I been blocked? This webs"
+  ],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "dischem",
+  "ok": true,
+  "count": 354,
+  "at": "2026-10-31T05:05:47.087Z",
+  "notes": [
+   "no products on https://www.dischem.co.za/on-promotion: title \"Just a moment...\" at https://www.dischem.co.za/on-promotion?p=1; text: www.dischem.co.za Performing security verification This website uses a security service to protect against malicious bot"
+  ],
+  "error": "Error: adapter returned no products"
+ },
+ {
+  "store": "babycity",
+  "ok": true,
+  "count": 2915,
+  "at": "2027-01-02T07:07:44.303Z",
+  "notes": []
+ },
+ {
+  "store": "babiesrus",
+  "ok": true,
+  "count": 2139,
+  "at": "2027-01-02T07:16:43.263Z",
+  "notes": [
+   "no products on https://www.babiesrus.co.za/promotions/view-all-deals: title \"View All Deals - Promotions | Babies R Us Online\" at https://www.babiesrus.co.za/promotions/view-all-deals?p=1; text: Skip to Content Stores Help My Account Sign In Register My Cart Search Search Department Brands Featured ",
+   "no products on https://www.babiesrus.co.za/dynamite-deals: title \"Dynamite Deals | Babies R Us Online\" at https://www.babiesrus.co.za/dynamite-deals?p=1; text: Skip to Content Stores Help My Account Sign In Register My Cart R 0.00 Your Cart It seems like your cart could use some "
+  ]
+ }
+]
